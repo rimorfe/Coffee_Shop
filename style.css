@@ -1,0 +1,29 @@
+/* Change the style of the whole page */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f1ea; /* Light beige coffee color */
+    color: #333230; /* Dark brown text */
+    padding: 20px;
+}
+
+/* Center the text in the header */
+header {
+    text-align: center;
+    background-color: #6f4e37; /* Coffee brown */
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Style the menu section */
+main {
+    margin-top: 30px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #6f4e37;
+}
